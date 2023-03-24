@@ -1,10 +1,18 @@
 # Windows
 
-You don't need any prerequisites to install on Windows. All the required files are packaged inside the .ZIP that you install.
+As a prerequisite, you must have a JRE installed on your machine. I've tried packaging it with the installation, but GitHub doesn't allow files above 100mb.
 
+## JRE
+I've outlined some ways to install it on Windows:
+* OpenJDK
+  * This is the open source version of the JDK and can be installed from [here](https://jdk.java.net/20/). The latest version of writing is 20. You'd find the 'Windows/x64' and download the .zip to the right. This downloads the main folder for the JDK and you will need to place it into your JAVA_HOME folder. This is normally: ```C:\\Program Files\Java```
+* Oracle
+  * You can install it from Oracle themselves, I find this easier because you don't have to fish around inside of File Explorer and you can just install it with a few clicks [here](https://www.oracle.com/java/technologies/downloads/#java20). This version is also JDK 20, but you can also install JDK 17 because of the longer support. Make sure you click on Windows to install the Windows version, and you can choose an installer.
+
+## Program Installation
 You will need to extract the .ZIP somewhere on your PC. (Desktop, Downloads, Documents, etc...)
 
-Then you can run the .EXE file. This .EXE must stay inside this folder because of the required files in the JRE folder. This is the Java Runtime Environment required files that the program needs to run.
+Then you can run the .EXE file. This .EXE should work anywhere on your PC as long as the JRE is detected. The default path is your JAVA_HOME folder, and it's where this program looks for it.
 
 After you run the program for the first time, it will make a folder inside your Documents folder. This is the default path for the program. By default, this is where your generated barcodes are placed, and you may change this folder at anytime inside the program and going to ***Settings > Change Code Directory***.
 
@@ -12,11 +20,11 @@ After that the installation is complete. Please proceed to the Usage page.
 
 # MacOS
 
-You don't need any prerequisites to install on MacOS. All of the required files are packaged inside of the .PKG file.
+You don't need any prerequisites to install on MacOS. All the required files are packaged inside the .PKG file.
 
-When you install this file, your Mac might flag this as unknown and it might not let you install. To bypass this, right click on the file then go to 'Open With' and choose 'Installer'. If you don't experience this issue then don't worry.
+When you install this file, your Mac might flag this as unknown and it might not let you install. To bypass this, right-click on the file, then go to 'Open With' and choose 'Installer'. If you don't experience this issue then don't worry.
 
-You will then find yourself inside of an installer. Follow the prompts and you might need to enter your password or use TouchID. The program should install with no issues.
+You will then find yourself inside an installer. Follow the prompts and you might need to enter your password or use TouchID. The program should install with no issues.
 
 Then navigate to your 'Applications' folder, this could be straight from Finder or from Launchpad. The program should be in that folder and you can run it normally.
 
