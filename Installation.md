@@ -20,7 +20,7 @@ Then you can run the .EXE file. This .EXE should work anywhere on your PC as lon
 
 After you run the program for the first time, it will make a folder inside your Documents folder. This is the default path for the program. By default, this is where your generated barcodes are placed, and you may change this folder at anytime inside the program and going to ***Settings > Change Code Directory***.
 
-After that the installation is complete. Please proceed to the Usage page.
+After that the installation is complete. Please proceed to the [usage](https://github.com/BlueberryTechnologies/Blueberry-Tech-Barcode-Editor/wiki/Usage) page.
 
 # MacOS
 
@@ -32,7 +32,7 @@ You will then find yourself inside an installer. Follow the prompts and you migh
 
 Then navigate to your 'Applications' folder, this could be straight from Finder or from Launchpad. The program should be in that folder and you can run it normally.
 
-After the installation is complete. Please proceed to the Usage page.
+After the installation is complete. Please proceed to the [usage](https://github.com/BlueberryTechnologies/Blueberry-Tech-Barcode-Editor/wiki/Usage) page.
 
 # Linux
 
@@ -61,4 +61,4 @@ To launch the program, enter:
 ```
 java -jar {name}.jar
 ```
-If everything installed correctly, then the program should launch.
+If everything installed correctly, then the program should launch. Proceed to the [usage](https://github.com/BlueberryTechnologies/Blueberry-Tech-Barcode-Editor/wiki/Usage) page.
