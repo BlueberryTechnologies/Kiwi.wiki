@@ -9,6 +9,10 @@ I've outlined some ways to install it on Windows:
 * Oracle
   * You can install it from Oracle themselves, I find this easier because you don't have to fish around inside of File Explorer and you can just install it with a few clicks [here](https://www.oracle.com/java/technologies/downloads/#java20). This version is also JDK 20, but you can also install JDK 17 because of the longer support. Make sure you click on Windows to install the Windows version, and you can choose an installer.
 
+If you've installed Java correctly, you may need to assign the %JAVA_HOME% variable. If you have an error stating "A Java Runtime Environment" is required after you've installed Java. [Here](https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html) is a webpage stating how to do that.
+
+Once you've installed the JRE everything should work correctly.
+
 ## Program Installation
 You will need to extract the .ZIP somewhere on your PC. (Desktop, Downloads, Documents, etc...)
 
