@@ -14,9 +14,7 @@ If you've installed Java correctly, you may need to assign the %JAVA_HOME% varia
 Once you've installed the JRE everything should work correctly.
 
 ## Program Installation
-You will need to extract the .ZIP somewhere on your PC. (Desktop, Downloads, Documents, etc...)
-
-Then you can run the .EXE file. This .EXE should work anywhere on your PC as long as the JRE is detected. The default path is your JAVA_HOME folder, and it's where this program looks for it.
+You can run the .EXE file. You might get a Windows Smart Screen popup, this program is not a virus! This .EXE should work anywhere on your PC as long as the JRE is detected. The default path is your JAVA_HOME folder, and it's where this program looks for it.
 
 After you run the program for the first time, it will make a folder inside your Documents folder. This is the default path for the program. By default, this is where your generated barcodes are placed, and you may change this folder at anytime inside the program and going to ***Settings > Change Code Directory***.
 
