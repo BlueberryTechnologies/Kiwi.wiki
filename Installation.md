@@ -4,10 +4,11 @@ As a prerequisite, you must have a JRE installed on your machine. I've tried pac
 
 ## JRE
 I've outlined some ways to install it on Windows:
-* OpenJDK
-  * This is the open source version of the JDK and can be installed from [here](https://jdk.java.net/20/). The latest version of writing is 20. You'd find the 'Windows/x64' and download the .zip to the right. This downloads the main folder for the JDK and you will need to place it into your JAVA_HOME folder. This is normally: ```C:\\Program Files\Java```
 * Oracle
   * You can install it from Oracle themselves, I find this easier because you don't have to fish around inside of File Explorer and you can just install it with a few clicks [here](https://www.oracle.com/java/technologies/downloads/#java20). This version is also JDK 20, but you can also install JDK 17 because of the longer support. Make sure you click on Windows to install the Windows version, and you can choose an installer.
+* OpenJDK
+  * This is the open source version of the JDK and can be installed from [here](https://jdk.java.net/20/). The latest version of writing is 20. You'd find the 'Windows/x64' and download the .zip to the right. This downloads the main folder for the JDK and you will need to place it into your JAVA_HOME folder. This is normally: ```C:\\Program Files\Java```
+
 
 If you've installed Java correctly, you may need to assign the %JAVA_HOME% variable. If you have an error stating "A Java Runtime Environment" is required after you've installed Java. [Here](https://confluence.atlassian.com/doc/setting-the-java_home-variable-in-windows-8895.html) is a webpage stating how to do that.
 
