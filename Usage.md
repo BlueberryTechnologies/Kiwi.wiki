@@ -26,7 +26,7 @@ As of the latest version, the menu bar has two sections:
 There are two portions of the About section.
 There is the About portion inside the About section. (I know) this will tell you some information about the program, like which version you have installed.
 
-There is also the Printer Resources portion. This will open a webpage on https://github.com/BlueberryTechnologies/Blueberry-Tech-Barcode-Editor/wiki and will show you this guide.
+There is also the Printer Resources portion. This will open a webpage on https://github.com/BlueberryTechnologies/Kiwi/wiki and will show you this guide.
 
 ## Settings
 This is arguably the more important menu because it has a lot of things you can change, such as:
