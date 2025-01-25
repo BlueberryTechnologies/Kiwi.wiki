@@ -1,3 +1,3 @@
-Welcome to the Blueberry-Tech-Barcode-Editor wiki!
+Welcome to the Kiwi wiki!
 
-To start please head [here](https://github.com/BlueberryTechnologies/Blueberry-Tech-Barcode-Editor/wiki/Getting-Started).
+To start please head [here](https://github.com/BlueberryTechnologies/Kiwi/wiki/Getting-Started).
